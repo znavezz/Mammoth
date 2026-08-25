@@ -31,3 +31,6 @@ Thumbs.db
 # --- Python ---
 __pycache__/
 *.pyc
+
+# graphify knowledge-graph output (regenerate: graphify extract . --code-only)
+graphify-out/
